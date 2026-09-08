@@ -1,0 +1,15 @@
+/* V17: document library integration. Original blog layout and theme are retained. */
+.home-actions{flex-wrap:wrap}
+.home-actions .library-entry{border-color:rgba(139,202,165,.45);color:#c7e8d2;background:rgba(46,107,69,.15)}
+.home-actions .library-entry:hover{background:#fff;color:#0d1711;border-color:#fff}
+.home-side-links .library-nav,.mobile-nav .library-nav{color:#c7e8d2}
+.library-bridge{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:25px 28px;margin:28px 0;border-color:rgba(139,202,165,.23);background:linear-gradient(115deg,rgba(35,74,54,.28),rgba(16,23,34,.7))}
+.library-bridge h2{font-size:22px;margin:8px 0;line-height:1.4;color:#e3f4e9}
+.library-bridge p{margin:0;color:var(--muted);font-size:14px;line-height:1.8}
+.library-kicker{font-size:12px;letter-spacing:2px;color:#9ac2a9}
+.library-bridge .library-entry{white-space:nowrap;border-color:rgba(139,202,165,.4);color:#c7e8d2;font-size:14px}
+.library-bridge .library-entry:hover{color:#0e1913;background:#fff;border-color:#fff}
+.library-text-link{display:inline-flex;gap:9px;align-items:center;color:#afceb9;font-size:14px;white-space:nowrap}
+.library-text-link:hover{color:#fff}
+.article-library{margin-top:40px}
+@media(max-width:760px){.library-bridge{padding:22px;flex-direction:column;align-items:flex-start;gap:18px}.library-bridge h2{font-size:20px}.library-text-link{font-size:13px}.section-head{flex-wrap:wrap;gap:12px}.home-actions{gap:10px}.home-actions .btn{font-size:14px}.home-side-links .library-nav{min-height:42px}}
