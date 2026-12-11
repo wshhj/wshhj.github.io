@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f1">
+  <meta name="description" content="时珩的个人照片网站，收录风景、城市和日常的片段。">
+  <title>时珩 · 光影手记</title>
+  <link rel="preload" href="images/lake.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="时珩 · 光影手记，首页">
+        <span class="brand-icon" aria-hidden="true"></span>
+        <span class="brand-copy"><strong>时珩</strong><span>光影手记</span></span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="#home" class="active">首页</a>
+        <a href="#gallery">照片集</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell" id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" id="cover-image" src="images/lake.webp" alt="晨雾中的山峰与湖面倒影" width="1536" height="1024" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <h1 id="hero-title">光影手记</h1>
+        <p>把路上的风景，和日常里的小事，留在这里。</p>
+        <a class="hero-link" href="#gallery">浏览照片</a>
+      </div>
+      <button class="hero-credit" id="open-cover" type="button" aria-label="查看封面照片：湖山之间"><span class="focus-icon" aria-hidden="true"></span> <span id="cover-title">湖山之间</span></button>
+    </section>
+
+    <section class="gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="gallery-heading">
+        <div>
+          <h2 id="gallery-title">照片集</h2>
+          <p class="gallery-meta"><span id="count" aria-live="polite">6 张</span><span aria-hidden="true" id="sample-separator">·</span><span id="sample-label">AI 示例照片</span></p>
+        </div>
+        <div class="filters" role="group" aria-label="按主题筛选">
+          <button type="button" data-filter="全部" aria-pressed="true">全部</button>
+          <button type="button" data-filter="风景" aria-pressed="false">风景</button>
+          <button type="button" data-filter="城市" aria-pressed="false">城市</button>
+          <button type="button" data-filter="日常" aria-pressed="false">日常</button>
+        </div>
+      </div>
+      <div id="photo-grid" class="photo-grid"></div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <span>时珩 · 光影手记</span>
+    <a href="#home">返回顶部</a>
+  </footer>
+
+  <dialog class="viewer" id="viewer" aria-labelledby="photo-title">
+    <div class="viewer-top">
+      <span id="photo-position" class="viewer-count" aria-live="polite"></span>
+      <button id="close-viewer" class="icon-button close-button" type="button" aria-label="关闭大图"><span aria-hidden="true"></span></button>
+    </div>
+    <div class="viewer-stage" id="viewer-stage">
+      <button id="previous-photo" class="icon-button step-button previous" type="button" aria-label="上一张"><span aria-hidden="true"></span></button>
+      <img id="full-photo" alt="">
+      <button id="next-photo" class="icon-button step-button next" type="button" aria-label="下一张"><span aria-hidden="true"></span></button>
+    </div>
+    <div class="viewer-caption">
+      <h2 id="photo-title"></h2>
+      <p id="photo-category"></p>
+    </div>
+  </dialog>
+</body>
+</html>
